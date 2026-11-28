@@ -1,5 +1,8 @@
 <div align="center">
   ME AND MY BOYFRIEND ME AND MY BOYFRIEND<br> 
+  
+  <sub>feel free to draw us lolol and send da big link in my ata<sub>
+  
   ⬇️⬇️⬇️⬇️⬇️⬇️⬇️⬇️<br>
 
 <div align="center">
