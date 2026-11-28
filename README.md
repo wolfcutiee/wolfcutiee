@@ -1,5 +1,5 @@
 <div align="center">
-  ME AND MY BOYF ME AND MY BOYF<br> 
+  ME AND MY BOYFRIEND ME AND MY BOYFRIEND<br> 
   ⬇️⬇️⬇️⬇️⬇️⬇️⬇️⬇️<br>
 
 <div align="center">
