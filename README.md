@@ -2,7 +2,7 @@
   
 
 
-<img width="431" height="242" alt="image" src="https://github.com/user-attachments/assets/0bd3af5f-96a2-4e57-ac32-a1973d62c0f0" />
+<img sarc="400" height="400" alt="ME BOYF" src="https://github.com/user-attachments/assets/7ba94d60-ee93-441b-9b57-1925c38ff483" />
 
 don't involve me into drama oke thx<br>
 this is a temporary layout<br>
