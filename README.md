@@ -15,5 +15,5 @@
 
 <img sarc="400" height="400" alt="ME BOYF" src="https://github.com/user-attachments/assets/3427b422-d410-43d3-82f5-ace8c96c20ec" /><br>
 
-[新book](https://ricksanchez.atabook.org)⠀⠀⠀⠀⠀⠀⠀[prns](https://pronouns.cc/@mortysmith)
+[新book](https://ricksanchez.atabook.org)⠀⠀⠀⠀⠀⠀⠀[info](https://fluffle.cc/rickpotion9)
 
