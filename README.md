@@ -1,11 +1,12 @@
 <img src="https://i.postimg.cc/mZKvCDQd/PERSONA.png" width="400" height="auto" align="left"></img></a>
 
 <div align="center">
-  ME AND MY BOYFRIEND ME AND MY BOYFRIEND<br> 
+ placeholder image ouubr 
   
-  <sub>feel free to draw us lolol and send da big link in my ata<sub>
+  <sub>feel free to draw us while its here tho lolol and send da big link in my ata<sub>
   
-  <img sarc="150" height="43" alt="tumblr_22d7c60e6a6e7812fd4900428f943b03_8b6ed3b5_500" src="https://github.com/user-attachments/assets/2b3e0dc4-01d3-4176-9032-fc47889dda71" />
+  <img width="434" height="524" alt="bows" src="https://github.com/user-attachments/assets/d5414736-3e9a-4643-b2d6-87b7ccb09e16" />
+
 
 
 <div align="center">
