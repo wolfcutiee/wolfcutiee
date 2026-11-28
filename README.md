@@ -1,4 +1,4 @@
-<img src="https://i.postimg.cc/zDhWDtpB/PERSONA.png" width="400" height="auto" align="right"></img></a>
+<img src="https://i.postimg.cc/zDhWDtpB/PERSONA.png" width="400" height="auto" align="left"></img></a>
 
 <div align="center">
   ME AND MY BOYFRIEND ME AND MY BOYFRIEND<br> 
