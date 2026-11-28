@@ -7,7 +7,7 @@
 
 <sup><sub>[@pt-stars](https://github.com/pt-stars) [@pt-fashion](https://github.com/pt-fashion) [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) [@pt-heavyfictkin](https://github.com/pt-heavyfictkin) </sub></sup>
 
-  <sup><sub>[@pt-friendships](https://github.com/pt-friendships) [@ship-town](https://github.com/ship-town) [@kaotown](https://github.com/kaotown) [@pt-piddlesjet](https://github.com/piddlesjet) </sub></sup>       <img sarc="40" height="40" alt="bows" src="https://github.com/user-attachments/assets/d5414736-3e9a-4643-b2d6-87b7ccb09e16" />
+  <sup><sub>[@pt-friendships](https://github.com/pt-friendships) [@ship-town](https://github.com/ship-town) [@kaotown](https://github.com/kaotown) [@pt-piddlesjet](https://github.com/piddlesjet) </sub></sup>       <img sarc="45" height="45" alt="bows" src="https://github.com/user-attachments/assets/d5414736-3e9a-4643-b2d6-87b7ccb09e16" />
 
 
 <sup><sub>ɗ𑄜n't inv𑄜lvᧉ mᧉ int𑄜 drama 𑄜kᧉ thx<br>
