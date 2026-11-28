@@ -1,20 +1,9 @@
 <img src="https://i.postimg.cc/mZKvCDQd/PERSONA.png" width="400" height="auto" align="left"></img></a>
 
-<div align="center">
- placeholder image ouubr
- 
-  <sub>feel free to draw us while its here tho lolol and send da big link in my ata<sub>
-
-  <img sarc="104" height="104" alt="bows" src="https://github.com/user-attachments/assets/d5414736-3e9a-4643-b2d6-87b7ccb09e16" />
-
 
 <div align="center">
 
-
-
-<img sarc="400" height="400" alt="ME BOYF" src="https://github.com/user-attachments/assets/7ba94d60-ee93-441b-9b57-1925c38ff483" /> 
-
-<sub>my art btw don't use it<sub><br>
+ <img sarc="104" height="104" alt="bows" src="https://github.com/user-attachments/assets/d5414736-3e9a-4643-b2d6-87b7ccb09e16" />
 
 
 don't involve me into drama oke thx<br>
