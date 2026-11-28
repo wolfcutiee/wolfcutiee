@@ -16,5 +16,5 @@
 <img sarc="400" height="400" alt="ME BOYF" src="https://github.com/user-attachments/assets/3427b422-d410-43d3-82f5-ace8c96c20ec" /><br>
 
 
-[<img src="https://i.postimg.cc/mg5vTyb4/uno.png" width="115">](https://fluffle.cc/primerick) [<img src="https://i.postimg.cc/T1fStkc0/dos.png" width="115">](https://ricksanchez.atabook.org) [<img src="https://i.postimg.cc/VLspMVvz/tres.png" width="115">](https://copied-ponies.straw.page)
+[<img src="https://i.postimg.cc/mg5vTyb4/uno.png" width="125">](https://fluffle.cc/primerick) [<img src="https://i.postimg.cc/T1fStkc0/dos.png" width="125">](https://ricksanchez.atabook.org) [<img src="https://i.postimg.cc/VLspMVvz/tres.png" width="125">](https://copied-ponies.straw.page)
 
