@@ -5,7 +5,8 @@
   
   <sub>feel free to draw us lolol and send da big link in my ata<sub>
   
-  ⬇️⬇️⬇️⬇️⬇️⬇️⬇️⬇️<br>
+  <img sarc="150" height="43" alt="tumblr_22d7c60e6a6e7812fd4900428f943b03_8b6ed3b5_500" src="https://github.com/user-attachments/assets/2b3e0dc4-01d3-4176-9032-fc47889dda71" />
+
 
 <div align="center">
   
