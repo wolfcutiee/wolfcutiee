@@ -2,6 +2,8 @@
 
 <img src="https://i.postimg.cc/mZKvCDQd/PERSONA.png" width="400" height="auto" align="left"></img></a>
 
+#### IM NOT A PROSHIPPER 🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨
+
 <div align="center">
 
 <sup><sub> ⠀     thank     u ⠀    <sup><sub>
