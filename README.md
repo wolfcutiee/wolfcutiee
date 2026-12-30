@@ -17,7 +17,7 @@
 <br>
 
 <sup><sub>ɗ𑄜n't inv𑄜lvᧉ mᧉ int𑄜 drama 𑄜kᧉ thx<br>
-***n𑄜 ɗni*** I ხl𑄜ck frᧉᧉly<br>
+***no dni*** I ხlock freely<br>
 **𝟝**tᧉᧉn yrs young<br><sup><sub>
 
 <img sarc="400" height="400" alt="ME BOYF" src="https://github.com/user-attachments/assets/3427b422-d410-43d3-82f5-ace8c96c20ec" /><br>
