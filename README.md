@@ -16,7 +16,7 @@
 <br>
 <br>
 
-<sup><sub>ɗ𑄜n't inv𑄜lvᧉ mᧉ int𑄜 drama 𑄜kᧉ thx<br>
+<sup><sub>don't involve me into drama okᧉ thx<br>
 ***no dni*** I ხlock freely<br>
 **𝟝**tᧉᧉn yrs young<br><sup><sub>
 
